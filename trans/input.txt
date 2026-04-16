@@ -1,0 +1,31 @@
+/*
+Программа C++
+*/
+int a, b = 5;
+// Структура point с координатами x и y типа int
+struct point {
+    int x = 5;
+    double y = b.b;
+};
+point p1 {};
+point p3 {5, 5};
+double const17 = 2.05E+10; // Константа в экспоненциальной форме
+int const16 = 0XFF;        // Целочисленная константа в 16 СС
+int main() {
+    int 
+    g 
+    = 
+    2
+    ;
+    a = p1.x + p1.y;
+    p1.x = 1;
+    point p1;
+    // Проверяем условие побитовым оператором XOR
+    if (a+a) {
+        if (p1.x == p1.y) { a = 5*(3 + 7)/10; }
+    }
+    else { a = p1.x + p1.y; }   
+    ;
+    return a;
+    return 5;
+}
